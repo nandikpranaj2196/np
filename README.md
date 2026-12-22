@@ -83,3 +83,58 @@ nif100/
 - Annual reports: 2007–2024
 
 Raw source files are NEVER modified by the ETL pipeline.
+
+
+---
+
+### 2. Mutual Fund Analytics (`README.md`)
+
+```markdown
+# Mutual Fund Analytics Pipeline
+
+An end-to-end Python analytics pipeline that ingests, models, and evaluates mutual fund data using a star schema to produce risk-adjusted performance metrics, composite scorecards, and visualizations.
+
+## Overview
+- **Goal:** Compare and rank mutual funds objectively on both returns and risk to identify consistently strong performers.
+- **Architecture:** Star schema (fact and dimension tables) for fast, structured analytical queries.
+
+## Architecture & Flow
+```text
+[Raw Fund Data] --> [Python ETL] --> [Star Schema (Fact/Dim)] --> [Risk-Adjusted Scoring] --> [Scorecards & Charts]
+git clone [https://github.com/nandikpranaj2196/](https://github.com/nandikpranaj2196/)<repo-name>.git
+cd <repo-name>
+pip install -r requirements.txt
+python main.py
+
+---
+
+### 3. Model Rocket Design & Flight Simulation (`README.md`)
+
+```markdown
+# Model Rocket Design & Flight Simulation
+
+Designed and built a model rocket with simulated apogee and stability analysis using OpenRocket during my work with Indian Space Lab.
+
+## Overview
+- **Goal:** Design a stable model rocket and verify its approximate apogee and flight profile before launch to stay within safe atmospheric limits.
+- **Focus:** Core aerodynamics, stability margins, and flight profile simulation.
+
+## Workflow
+```text
+[Airframe & Fin Design] --> [OpenRocket Simulation] --> [Apogee & Stability Check] --> [Build & Safe Flight Plan]
+# File Integrity Monitoring (FIM) Framework for False Alarm Reduction
+
+An intelligent File Integrity Monitoring (FIM) framework that preserves file integrity while accurately distinguishing expected file changes from malicious activity, using SHA-256 hashing and an automated bot for real-time monitoring and instant alerts.
+
+## Overview
+- **Goal:** Detect unauthorized file modifications in real time while reducing false alarms caused by benign updates.
+- **Core Mechanism:** Cryptographic hashing (`SHA-256`) paired with baseline comparison and automated alerting.
+
+## Workflow
+```text
+[Monitored Files] --> [SHA-256 Hash] --> [Compare vs Baseline] --> [Benign? Log / Skip] / [Mismatch? Bot Alert]
+git clone [https://github.com/nandikpranaj2196/](https://github.com/nandikpranaj2196/)<repo-name>.git
+cd <repo-name>
+pip install -r requirements.txt
+python main.py
+
